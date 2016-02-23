@@ -33,7 +33,7 @@ Para chamar/executar nosso script em Python a partir do PHP e retomar os resulta
 
 ```php
 <?php
-  $placa = 'MHZ4194';
+  $placa = 'M**4***';
   $informacoesDaPlacaEmJSON = shell_exec('python placa.py ' . $placa);
   $informacoesDaPlaca = json_decode($informacoesDaPlacaEmJSON);
 ?>
