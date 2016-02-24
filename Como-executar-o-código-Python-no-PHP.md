@@ -31,6 +31,8 @@ print(json_result)
 
 Para chamar/executar nosso script em Python a partir do PHP e retomar os resultados é bem simples também:
 
+**Cuidado com o comando shell_exec, ele deixa seu código suscetível a injections de código malicioso.** 
+
 ```php
 <?php
   $placa = 'M**4***';
