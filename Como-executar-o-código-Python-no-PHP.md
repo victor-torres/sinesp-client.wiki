@@ -1,3 +1,8 @@
+# **UPDATE:**
+O usuário [chapeupreto](https://github.com/chapeupreto) fez uma versão do script totalmente em PHP baseada em nosso script Python: https://github.com/chapeupreto/sinesp
+
+***
+
 Muita gente me perguntou como obter os resultados gerados pela biblioteca Python do SINESP Client no PHP.
 
 Aqui descrevo como chamar um script simples em Python (baseado no exemplo que tem no README da nossa biblioteca) para enviar os dados obtidos em formato JSON para nossa aplicação em PHP, onde iremos receber e utilizar da melhor forma possível.
